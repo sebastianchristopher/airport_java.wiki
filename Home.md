@@ -1,4 +1,4 @@
-Part of Learning a New Language
+# Learning a New Language
 
 The Makers Friday challenge was to implement the Airport challenge in a new language. The result can be seen in the code section of this repo. Below are some of my processes for learning a new language.
 
